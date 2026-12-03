@@ -3,14 +3,14 @@
   "connector_id": "20_STATUS_PUBLISHER",
   "connector_version": "v0004",
   "workflow_name": "v04.UWI_LANE20",
-  "generated_at": "2026-12-03T11:15:00.058Z",
-  "run_id": "20_STATUS_PUBLISHER-20261203T111500Z-001",
+  "generated_at": "2026-12-03T21:15:00.092Z",
+  "run_id": "20_STATUS_PUBLISHER-20261203T211500Z-001",
   "current_cycle": {
-    "expected_cycle": "03:00",
+    "expected_cycle": "13:00",
     "timezone": "America/Los_Angeles",
-    "expected_start_local": "2026-12-03T03:00:00",
-    "expected_start_utc": "2026-12-03T11:00:00.000Z",
-    "lane20_generated_at": "2026-12-03T11:15:00.058Z"
+    "expected_start_local": "2026-12-03T13:00:00",
+    "expected_start_utc": "2026-12-03T21:00:00.000Z",
+    "lane20_generated_at": "2026-12-03T21:15:00.092Z"
   },
   "system_result": "DEGRADED",
   "overall": {
@@ -21,80 +21,80 @@
   "lane_cycle_completeness": [
     {
       "lane_id": "01_ROUTE_CONDITIONS",
-      "latest_run_id": "01_ROUTE_CONDITIONS-20261203T110000Z-001",
+      "latest_run_id": "01_ROUTE_CONDITIONS-20261203T210000Z-001",
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.428Z",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.206Z",
       "data_status": "degraded",
       "lkg_used": false,
       "event_count": 1
     },
     {
       "lane_id": "02_WEATHER",
-      "latest_run_id": "02_WEATHER-20261203T110000Z-001",
+      "latest_run_id": "02_WEATHER-20261203T210000Z-001",
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.576Z",
-      "data_status": "no_relevant_events",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.254Z",
+      "data_status": "ok",
       "lkg_used": false,
-      "event_count": 0
+      "event_count": 1
     },
     {
       "lane_id": "03_AIR_QUALITY",
-      "latest_run_id": "03_AIR_QUALITY-20261203T110000Z-001",
+      "latest_run_id": "03_AIR_QUALITY-20261203T210000Z-001",
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.615Z",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.241Z",
       "data_status": "degraded",
       "lkg_used": false,
       "event_count": 2
     },
     {
       "lane_id": "04_WILDFIRE",
-      "latest_run_id": "04_WILDFIRE-20261203T110000Z-001",
+      "latest_run_id": "04_WILDFIRE-20261203T210000Z-001",
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.449Z",
-      "data_status": "degraded",
-      "lkg_used": true,
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.227Z",
+      "data_status": "no_relevant_events",
+      "lkg_used": false,
       "event_count": 0
     },
     {
       "lane_id": "05_FLOOD_CONDITIONS",
-      "latest_run_id": "05_FLOOD_CONDITIONS-20261203T110000Z-001",
+      "latest_run_id": "05_FLOOD_CONDITIONS-20261203T210000Z-001",
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.513Z",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.275Z",
       "data_status": "degraded",
       "lkg_used": false,
-      "event_count": 4
+      "event_count": 5
     },
     {
       "lane_id": "06_TRAIL_INFRASTRUCTURE_STATUS",
-      "latest_run_id": "06_TRAIL_INFRASTRUCTURE_STATUS-20261203T110000Z-001",
+      "latest_run_id": "06_TRAIL_INFRASTRUCTURE_STATUS-20261203T210000Z-001",
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.649Z",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.284Z",
       "data_status": "degraded",
       "lkg_used": false,
       "event_count": 5
     },
     {
       "lane_id": "07_GOVERNMENT_SAFETY_ALERTS",
-      "latest_run_id": "07_GOVERNMENT_SAFETY_ALERTS-20261203T110000Z-001",
+      "latest_run_id": "07_GOVERNMENT_SAFETY_ALERTS-20261203T210000Z-001",
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.583Z",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.245Z",
       "data_status": "ok",
       "lkg_used": false,
       "event_count": 3
     },
     {
       "lane_id": "08_ROUTE_FACILITIES",
-      "latest_run_id": "08_ROUTE_FACILITIES-20261203T110000Z-001",
+      "latest_run_id": "08_ROUTE_FACILITIES-20261203T210000Z-001",
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.462Z",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.212Z",
       "data_status": "ok",
       "lkg_used": false,
       "event_count": 0
@@ -106,20 +106,20 @@
       "available": true,
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "expected_cycle": "03:00",
-      "expected_start_utc": "2026-12-03T11:00:00.000Z",
-      "latest_run_id": "01_ROUTE_CONDITIONS-20261203T110000Z-001",
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.428Z",
+      "expected_cycle": "13:00",
+      "expected_start_utc": "2026-12-03T21:00:00.000Z",
+      "latest_run_id": "01_ROUTE_CONDITIONS-20261203T210000Z-001",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.206Z",
       "display_severity": "watch",
       "data_status": "degraded",
       "freshness": {
         "overall_state": "stale",
-        "computed_at": "2026-12-03T11:01:01.847Z",
+        "computed_at": "2026-12-03T21:01:02.423Z",
         "oldest_relevant_source_age_minutes": 0,
         "stale_source_ids": []
       },
-      "published_at": "2026-12-03T11:01:01.847Z",
-      "generated_at": "2026-12-03T11:00:00.428Z",
+      "published_at": "2026-12-03T21:01:02.423Z",
+      "generated_at": "2026-12-03T21:00:00.206Z",
       "connector_health": {
         "schema_version": "1.0.0",
         "connector_id": "01_ROUTE_CONDITIONS",
@@ -182,9 +182,9 @@
           "details": "Official King County page states the trail is closed between Louis Thompson Rd NE and NE Inglewood Hill Rd, starting June 1, 2026 through the end of 2026, with no detour.",
           "effective_start": "2026-06-01T00:00:00Z",
           "effective_end": "2026-12-31T23:59:59Z",
-          "discovered_at": "2026-12-03T11:00:00.428Z",
-          "last_verified_at": "2026-12-03T11:00:00.428Z",
-          "published_observation_at": "2026-12-03T11:00:00.428Z",
+          "discovered_at": "2026-12-03T21:00:00.206Z",
+          "last_verified_at": "2026-12-03T21:00:00.206Z",
+          "published_observation_at": "2026-12-03T21:00:00.206Z",
           "location_description_raw": "Between Louis Thompson Rd NE and NE Inglewood Hill Rd.",
           "trail_or_street_name": "East Lake Sammamish Trail",
           "route_sections": [
@@ -212,9 +212,9 @@
           "provenance": {
             "source_name": "King County Parks - East Lake Sammamish Trail page",
             "source_url": "https://kingcounty.gov/en/dept/dnrp/nature-recreation/parks-recreation/king-county-parks/trails/leafline-trails/east-lake-sammamish",
-            "retrieved_at": "2026-12-03T11:00:00.428Z",
+            "retrieved_at": "2026-12-03T21:00:00.206Z",
             "retrieval_method": "html_page_fetch",
-            "content_hash": "hash_98189f39"
+            "content_hash": "hash_a6324793"
           }
         }
       ]
@@ -224,20 +224,20 @@
       "available": true,
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "expected_cycle": "03:00",
-      "expected_start_utc": "2026-12-03T11:00:00.000Z",
-      "latest_run_id": "02_WEATHER-20261203T110000Z-001",
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.576Z",
+      "expected_cycle": "13:00",
+      "expected_start_utc": "2026-12-03T21:00:00.000Z",
+      "latest_run_id": "02_WEATHER-20261203T210000Z-001",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.254Z",
       "display_severity": "normal",
-      "data_status": "no_relevant_events",
+      "data_status": "ok",
       "freshness": {
         "overall_state": "fresh",
-        "computed_at": "2026-12-03T11:01:15.271Z",
+        "computed_at": "2026-12-03T21:01:25.175Z",
         "oldest_relevant_source_age_minutes": 0,
         "stale_source_ids": []
       },
-      "published_at": "2026-12-03T11:01:15.271Z",
-      "generated_at": "2026-12-03T11:00:00.576Z",
+      "published_at": "2026-12-03T21:01:25.175Z",
+      "generated_at": "2026-12-03T21:00:00.254Z",
       "connector_health": {
         "schema_version": "1.0.0",
         "connector_id": "02_WEATHER",
@@ -250,7 +250,7 @@
         "published_written": true
       },
       "lkg_used": false,
-      "event_count": 0,
+      "event_count": 1,
       "source_health_summary": [
         {
           "source_id": "02_WEATHER:NWS-01",
@@ -290,34 +290,86 @@
         }
       ],
       "pointer_or_parse_error": null,
-      "events": []
+      "events": [
+        {
+          "event_id": "threshold:WP1:precipitation_caution:2026-12-03T14:00:00Z",
+          "source_id": "02_WEATHER:NWS-04",
+          "source_local_id": null,
+          "event_type": "connector_threshold_advisory",
+          "record_type": "connector_threshold_advisory",
+          "status": "active",
+          "is_official": false,
+          "severity": "caution",
+          "certainty": "Observed",
+          "urgency": "Expected",
+          "effective_at": "2026-12-03T14:00:00Z",
+          "expires_at": "2026-12-03T21:00:00.254Z",
+          "point_ids": [
+            "WP1"
+          ],
+          "forecast_zone_ids": [
+            "WAZ315"
+          ],
+          "county_zone_ids": [
+            "WAC033"
+          ],
+          "headline": "precipitation_caution",
+          "description": "Probability of precipitation at or above caution threshold.",
+          "instruction": null,
+          "official_product_identifier": null,
+          "threshold_flags": [
+            {
+              "code": "precipitation_caution",
+              "severity": "caution",
+              "description": "Probability of precipitation at or above caution threshold."
+            }
+          ],
+          "route_relevance": {
+            "classification": "confirmed_route_impact",
+            "method": "point_registry_threshold_eval",
+            "distance_to_route_km": 0,
+            "buffer_km": null,
+            "matched_terms": [
+              "precipitation_caution"
+            ],
+            "manual_review_required": false
+          },
+          "provenance": {
+            "source_name": "NWS raw gridpoint forecast data",
+            "source_url": null,
+            "retrieved_at": "2026-12-03T21:00:00.254Z",
+            "retrieval_method": "grid",
+            "content_hash": null
+          }
+        }
+      ]
     },
     "03_AIR_QUALITY": {
       "lane_label": "Air Quality",
       "available": true,
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "expected_cycle": "03:00",
-      "expected_start_utc": "2026-12-03T11:00:00.000Z",
-      "latest_run_id": "03_AIR_QUALITY-20261203T110000Z-001",
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.615Z",
+      "expected_cycle": "13:00",
+      "expected_start_utc": "2026-12-03T21:00:00.000Z",
+      "latest_run_id": "03_AIR_QUALITY-20261203T210000Z-001",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.241Z",
       "display_severity": "watch",
       "data_status": "degraded",
       "freshness": {
         "overall_state": "stale",
-        "computed_at": "2026-12-03T11:00:16.575Z",
+        "computed_at": "2026-12-03T21:00:09.978Z",
         "oldest_relevant_source_age_minutes": 0,
         "stale_source_ids": []
       },
-      "published_at": "2026-12-03T11:00:16.575Z",
-      "generated_at": "2026-12-03T11:00:00.615Z",
+      "published_at": "2026-12-03T21:00:09.978Z",
+      "generated_at": "2026-12-03T21:00:00.241Z",
       "connector_health": {
         "schema_version": "1.0.0",
         "connector_id": "03_AIR_QUALITY",
         "status": "degraded",
         "failed_stage": null,
         "warning_count": 6,
-        "error_count": 8,
+        "error_count": 6,
         "used_last_known_good": false,
         "candidate_written": true,
         "published_written": true
@@ -327,8 +379,8 @@
       "source_health_summary": [
         {
           "source_id": "03_AIR_QUALITY:ECO-01",
-          "status": "failed",
-          "error_count": 1,
+          "status": "empty_but_valid",
+          "error_count": 0,
           "warning_count": 0
         },
         {
@@ -405,7 +457,7 @@
           "status": "forecast",
           "severity": "unhealthy",
           "category_label": "Contextual smoke report",
-          "effective_at": "2026-12-03T11:00:00.615Z",
+          "effective_at": "2026-12-03T21:00:00.241Z",
           "expires_at": null,
           "route_relevant": true,
           "wildfire_smoke_related": true,
@@ -430,34 +482,32 @@
       "available": true,
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "expected_cycle": "03:00",
-      "expected_start_utc": "2026-12-03T11:00:00.000Z",
-      "latest_run_id": "04_WILDFIRE-20261203T110000Z-001",
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.449Z",
-      "display_severity": "watch",
-      "data_status": "degraded",
+      "expected_cycle": "13:00",
+      "expected_start_utc": "2026-12-03T21:00:00.000Z",
+      "latest_run_id": "04_WILDFIRE-20261203T210000Z-001",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.227Z",
+      "display_severity": "normal",
+      "data_status": "no_relevant_events",
       "freshness": {
-        "overall_state": "stale",
-        "computed_at": "2026-12-03T11:00:10.282Z",
+        "overall_state": "fresh",
+        "computed_at": "2026-12-03T21:00:05.368Z",
         "oldest_relevant_source_age_minutes": 0,
-        "stale_source_ids": [
-          "04_WILDFIRE:NOAA-01"
-        ]
+        "stale_source_ids": []
       },
-      "published_at": "2026-12-03T11:00:10.282Z",
-      "generated_at": "2026-12-03T11:00:00.449Z",
+      "published_at": "2026-12-03T21:00:05.368Z",
+      "generated_at": "2026-12-03T21:00:00.227Z",
       "connector_health": {
         "schema_version": "1.0.0",
         "connector_id": "04_WILDFIRE",
-        "status": "degraded",
+        "status": "ok",
         "failed_stage": null,
-        "warning_count": 6,
-        "error_count": 1,
-        "used_last_known_good": true,
+        "warning_count": 5,
+        "error_count": 0,
+        "used_last_known_good": false,
         "candidate_written": true,
         "published_written": true
       },
-      "lkg_used": true,
+      "lkg_used": false,
       "event_count": 0,
       "source_health_summary": [
         {
@@ -480,9 +530,9 @@
         },
         {
           "source_id": "04_WILDFIRE:NOAA-01",
-          "status": "using_last_known_good",
-          "error_count": 1,
-          "warning_count": 2
+          "status": "empty_but_valid",
+          "error_count": 0,
+          "warning_count": 1
         },
         {
           "source_id": "04_WILDFIRE:KC-01",
@@ -499,39 +549,39 @@
       "available": true,
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "expected_cycle": "03:00",
-      "expected_start_utc": "2026-12-03T11:00:00.000Z",
-      "latest_run_id": "05_FLOOD_CONDITIONS-20261203T110000Z-001",
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.513Z",
+      "expected_cycle": "13:00",
+      "expected_start_utc": "2026-12-03T21:00:00.000Z",
+      "latest_run_id": "05_FLOOD_CONDITIONS-20261203T210000Z-001",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.275Z",
       "display_severity": "watch",
       "data_status": "degraded",
       "freshness": {
         "overall_state": "stale",
-        "computed_at": "2026-12-03T11:01:27.083Z",
+        "computed_at": "2026-12-03T21:00:56.331Z",
         "oldest_relevant_source_age_minutes": 0,
         "stale_source_ids": []
       },
-      "published_at": "2026-12-03T11:01:27.083Z",
-      "generated_at": "2026-12-03T11:00:00.513Z",
+      "published_at": "2026-12-03T21:00:56.331Z",
+      "generated_at": "2026-12-03T21:00:00.275Z",
       "connector_health": {
         "schema_version": "1.0.0",
         "connector_id": "05_FLOOD_CONDITIONS",
         "status": "degraded",
         "failed_stage": null,
         "warning_count": 3,
-        "error_count": 4,
+        "error_count": 3,
         "used_last_known_good": false,
         "candidate_written": true,
         "published_written": true
       },
       "lkg_used": false,
-      "event_count": 4,
+      "event_count": 5,
       "source_health_summary": [
         {
           "source_id": "05_FLOOD_CONDITIONS:USGS-01",
-          "status": "failed",
-          "error_count": 1,
-          "warning_count": 1
+          "status": "ok",
+          "error_count": 0,
+          "warning_count": 0
         },
         {
           "source_id": "05_FLOOD_CONDITIONS:USGS-02",
@@ -591,21 +641,59 @@
       "pointer_or_parse_error": null,
       "events": [
         {
+          "event_id": "05_FLOOD_CONDITIONS:USGS-01:gauge-observation:advisory:monitoring",
+          "event_type": "gauge_observation",
+          "status": "monitoring",
+          "severity": "advisory",
+          "route_impact": "elevated_water",
+          "title": "Issaquah Creek gauge observation",
+          "summary": "USGS observation | value=74 | unit=mixed | 2026-12-03T12:15:00.000-08:00",
+          "source_id": "05_FLOOD_CONDITIONS:USGS-01",
+          "source_event_ref": "00060",
+          "observed_at": "2026-12-03T12:15:00.000-08:00",
+          "effective_until": null,
+          "official_category": "USGS:12121600:00060:00000",
+          "metric": {
+            "metric_name": "stage_or_flow",
+            "metric_value": 74,
+            "unit": "mixed"
+          },
+          "location": {
+            "name": "Issaquah Creek near Issaquah",
+            "latitude": 47.5525,
+            "longitude": -122.0467,
+            "route_section_ids": [
+              "10_issaquah_approach_terminus"
+            ]
+          },
+          "route_relevance": {
+            "method": "point_to_route_distance",
+            "distance_km": 0.173,
+            "confidence": "high",
+            "reason": "Gauge lies at the route terminus and directly monitors Issaquah Creek near the GPX end point."
+          },
+          "provenance": {
+            "source_url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=12121600&parameterCd=00060,00065",
+            "retrieved_at": "2026-12-03T21:00:00.275Z",
+            "source_record_hash": "hash_181cff03"
+          }
+        },
+        {
           "event_id": "05_FLOOD_CONDITIONS:USGS-02:gauge-observation:advisory:monitoring",
           "event_type": "gauge_observation",
           "status": "monitoring",
           "severity": "advisory",
           "route_impact": "elevated_water",
           "title": "Issaquah Creek gauge observation",
-          "summary": "USGS observation | value=23.9 | unit=mixed | 2026-12-03T02:45:00.000-08:00",
+          "summary": "USGS observation | value=25.3 | unit=mixed | 2026-12-03T12:45:00.000-08:00",
           "source_id": "05_FLOOD_CONDITIONS:USGS-02",
           "source_event_ref": "00060",
-          "observed_at": "2026-12-03T02:45:00.000-08:00",
+          "observed_at": "2026-12-03T12:45:00.000-08:00",
           "effective_until": null,
           "official_category": "USGS:12120600:00060:00000",
           "metric": {
             "metric_name": "stage_or_flow",
-            "metric_value": 23.9,
+            "metric_value": 25.3,
             "unit": "mixed"
           },
           "location": {
@@ -624,8 +712,8 @@
           },
           "provenance": {
             "source_url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=12120600&parameterCd=00060,00065",
-            "retrieved_at": "2026-12-03T11:00:00.513Z",
-            "source_record_hash": "hash_01832285"
+            "retrieved_at": "2026-12-03T21:00:00.275Z",
+            "source_record_hash": "hash_69138194"
           }
         },
         {
@@ -635,10 +723,10 @@
           "severity": "advisory",
           "route_impact": "elevated_water",
           "title": "Lake Sammamish shoreline context observed",
-          "summary": "USGS observation | value=26.66 | unit=ft | 2026-12-03T02:15:00.000-08:00",
+          "summary": "USGS observation | value=26.66 | unit=ft | 2026-12-03T12:15:00.000-08:00",
           "source_id": "05_FLOOD_CONDITIONS:USGS-03",
           "source_event_ref": "62614",
-          "observed_at": "2026-12-03T02:15:00.000-08:00",
+          "observed_at": "2026-12-03T12:15:00.000-08:00",
           "effective_until": null,
           "official_category": "USGS:12122000:62614:00000",
           "metric": {
@@ -664,8 +752,8 @@
           },
           "provenance": {
             "source_url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=12122000",
-            "retrieved_at": "2026-12-03T11:00:00.513Z",
-            "source_record_hash": "hash_333f5633"
+            "retrieved_at": "2026-12-03T21:00:00.275Z",
+            "source_record_hash": "hash_6ae4b6ac"
           }
         },
         {
@@ -678,7 +766,7 @@
           "summary": "Observed stage=n/a | flow=n/a | category=no_flooding | forecast=n/a",
           "source_id": "05_FLOOD_CONDITIONS:NWPS-01",
           "source_event_ref": null,
-          "observed_at": "2026-12-03T08:15:00Z",
+          "observed_at": "2026-12-03T18:15:00Z",
           "effective_until": null,
           "official_category": "no_flooding",
           "metric": {
@@ -704,8 +792,8 @@
           },
           "provenance": {
             "source_url": "https://api.water.noaa.gov/nwps/v1/gauges/ISSW1",
-            "retrieved_at": "2026-12-03T11:00:00.513Z",
-            "source_record_hash": "hash_cea22340"
+            "retrieved_at": "2026-12-03T21:00:00.275Z",
+            "source_record_hash": "hash_e2e2ad7b"
           }
         },
         {
@@ -718,7 +806,7 @@
           "summary": "Observed stage=n/a | flow=n/a | category=not_defined | forecast=n/a",
           "source_id": "05_FLOOD_CONDITIONS:NWPS-02",
           "source_event_ref": null,
-          "observed_at": "2026-12-03T09:45:00Z",
+          "observed_at": "2026-12-03T19:45:00Z",
           "effective_until": null,
           "official_category": "not_defined",
           "metric": {
@@ -744,8 +832,8 @@
           },
           "provenance": {
             "source_url": "https://api.water.noaa.gov/nwps/v1/gauges/ISQW1",
-            "retrieved_at": "2026-12-03T11:00:00.513Z",
-            "source_record_hash": "hash_223dcdc1"
+            "retrieved_at": "2026-12-03T21:00:00.275Z",
+            "source_record_hash": "hash_8c1c8945"
           }
         }
       ]
@@ -755,20 +843,20 @@
       "available": true,
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "expected_cycle": "03:00",
-      "expected_start_utc": "2026-12-03T11:00:00.000Z",
-      "latest_run_id": "06_TRAIL_INFRASTRUCTURE_STATUS-20261203T110000Z-001",
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.649Z",
+      "expected_cycle": "13:00",
+      "expected_start_utc": "2026-12-03T21:00:00.000Z",
+      "latest_run_id": "06_TRAIL_INFRASTRUCTURE_STATUS-20261203T210000Z-001",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.284Z",
       "display_severity": "watch",
       "data_status": "degraded",
       "freshness": {
         "overall_state": "stale",
-        "computed_at": "2026-12-03T11:01:07.659Z",
+        "computed_at": "2026-12-03T21:01:08.441Z",
         "oldest_relevant_source_age_minutes": 0,
         "stale_source_ids": []
       },
-      "published_at": "2026-12-03T11:01:07.659Z",
-      "generated_at": "2026-12-03T11:00:00.649Z",
+      "published_at": "2026-12-03T21:01:08.441Z",
+      "generated_at": "2026-12-03T21:00:00.284Z",
       "connector_health": {
         "status": "degraded",
         "branches_total": 8,
@@ -831,9 +919,9 @@
       "pointer_or_parse_error": null,
       "events": [
         {
-          "event_id": "06_TRAIL_INFRASTRUCTURE_STATUS:KC-01:c0686a48",
+          "event_id": "06_TRAIL_INFRASTRUCTURE_STATUS:KC-01:c7ce94c6",
           "source_id": "06_TRAIL_INFRASTRUCTURE_STATUS:KC-01",
-          "source_record_id": "d8c6d004",
+          "source_record_id": "8d8c81e2",
           "event_type": "other",
           "status": "closed",
           "severity": "high",
@@ -841,7 +929,7 @@
           "summary": "{\"data\":\"\\r\\n\\r\\n\\r\\n\\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n\\r\\n \\r\\n\\r\\n\\r\\n\\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n Burke-Gilman Trail - King County, Washington \\r\\n \\r\\n\\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n\\r\\n\\r\\n \\r\\n \\",
           "effective_start": null,
           "effective_end": null,
-          "updated_at": "2026-12-03T11:00:00.649Z",
+          "updated_at": "2026-12-03T21:00:00.284Z",
           "route_relevance": {
             "classification": "confirmed_route_impact",
             "method": "text_location_match",
@@ -870,7 +958,7 @@
             "source_name": "King County Parks Burke-Gilman Trail page",
             "agency": "King County",
             "url": "https://cd10-prod.kingcounty.gov/en/dept/dnrp/nature-recreation/parks-recreation/king-county-parks/trails/leafline-trails/burke-gilman",
-            "retrieved_at": "2026-12-03T11:00:00.649Z",
+            "retrieved_at": "2026-12-03T21:00:00.284Z",
             "published_or_observed_at": null
           },
           "ownership": {
@@ -884,7 +972,7 @@
           "provenance": {
             "source_name": "King County Parks Burke-Gilman Trail page",
             "source_url": "https://cd10-prod.kingcounty.gov/en/dept/dnrp/nature-recreation/parks-recreation/king-county-parks/trails/leafline-trails/burke-gilman",
-            "retrieved_at": "2026-12-03T11:00:00.649Z",
+            "retrieved_at": "2026-12-03T21:00:00.284Z",
             "source_notes": "HTML lane-06 source parsed from body text.",
             "corroborating_source_ids": [
               "06_TRAIL_INFRASTRUCTURE_STATUS:KC-01"
@@ -892,9 +980,9 @@
           }
         },
         {
-          "event_id": "06_TRAIL_INFRASTRUCTURE_STATUS:KC-02:5036742c",
+          "event_id": "06_TRAIL_INFRASTRUCTURE_STATUS:KC-02:ef59e8e6",
           "source_id": "06_TRAIL_INFRASTRUCTURE_STATUS:KC-02",
-          "source_record_id": "f4cacb9f",
+          "source_record_id": "0b723a37",
           "event_type": "other",
           "status": "closed",
           "severity": "high",
@@ -902,7 +990,7 @@
           "summary": "{\"data\":\"\\r\\n\\r\\n\\r\\n\\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n\\r\\n \\r\\n\\r\\n\\r\\n\\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n Sammamish River Trail - King County, Washington \\r\\n \\r\\n\\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n\\r\\n\\r\\n \\r\\",
           "effective_start": null,
           "effective_end": null,
-          "updated_at": "2026-12-03T11:00:00.649Z",
+          "updated_at": "2026-12-03T21:00:00.284Z",
           "route_relevance": {
             "classification": "confirmed_route_impact",
             "method": "text_location_match",
@@ -933,7 +1021,7 @@
             "source_name": "King County Parks Sammamish River Trail page",
             "agency": "King County",
             "url": "https://cd10-prod.kingcounty.gov/en/dept/dnrp/nature-recreation/parks-recreation/king-county-parks/trails/leafline-trails/sammamish-river-trail",
-            "retrieved_at": "2026-12-03T11:00:00.649Z",
+            "retrieved_at": "2026-12-03T21:00:00.284Z",
             "published_or_observed_at": null
           },
           "ownership": {
@@ -948,7 +1036,7 @@
           "provenance": {
             "source_name": "King County Parks Sammamish River Trail page",
             "source_url": "https://cd10-prod.kingcounty.gov/en/dept/dnrp/nature-recreation/parks-recreation/king-county-parks/trails/leafline-trails/sammamish-river-trail",
-            "retrieved_at": "2026-12-03T11:00:00.649Z",
+            "retrieved_at": "2026-12-03T21:00:00.284Z",
             "source_notes": "HTML lane-06 source parsed from body text.",
             "corroborating_source_ids": [
               "06_TRAIL_INFRASTRUCTURE_STATUS:KC-02"
@@ -956,9 +1044,9 @@
           }
         },
         {
-          "event_id": "06_TRAIL_INFRASTRUCTURE_STATUS:KC-03:c76c4ebd",
+          "event_id": "06_TRAIL_INFRASTRUCTURE_STATUS:KC-03:6bf2b9f0",
           "source_id": "06_TRAIL_INFRASTRUCTURE_STATUS:KC-03",
-          "source_record_id": "ec3a927c",
+          "source_record_id": "dcebb1df",
           "event_type": "culvert",
           "status": "closed",
           "severity": "high",
@@ -966,7 +1054,7 @@
           "summary": "King County reports the East Lake Sammamish Trail is closed for culvert replacement and related access work.",
           "effective_start": null,
           "effective_end": null,
-          "updated_at": "2026-12-03T11:00:00.649Z",
+          "updated_at": "2026-12-03T21:00:00.284Z",
           "route_relevance": {
             "classification": "confirmed_route_impact",
             "method": "named_trail_match",
@@ -997,7 +1085,7 @@
             "source_name": "King County Parks East Lake Sammamish Trail page",
             "agency": "King County",
             "url": "https://cd10-prod.kingcounty.gov/en/dept/dnrp/nature-recreation/parks-recreation/king-county-parks/trails/leafline-trails/east-lake-sammamish",
-            "retrieved_at": "2026-12-03T11:00:00.649Z",
+            "retrieved_at": "2026-12-03T21:00:00.284Z",
             "published_or_observed_at": null
           },
           "ownership": {
@@ -1011,7 +1099,7 @@
           "provenance": {
             "source_name": "King County Parks East Lake Sammamish Trail page",
             "source_url": "https://cd10-prod.kingcounty.gov/en/dept/dnrp/nature-recreation/parks-recreation/king-county-parks/trails/leafline-trails/east-lake-sammamish",
-            "retrieved_at": "2026-12-03T11:00:00.649Z",
+            "retrieved_at": "2026-12-03T21:00:00.284Z",
             "source_notes": "HTML lane-06 source parsed from body text.",
             "corroborating_source_ids": [
               "06_TRAIL_INFRASTRUCTURE_STATUS:KC-03"
@@ -1029,7 +1117,7 @@
           "summary": "{\"data\":\"\\r\\n \\r\\n \\r\\n \\r\\n George Davis Creek Fish Passage and Storm Improvement Project | City of Sammamish \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n\\r\\n \\r\\n\\r\\n \\r\\n\\r\\n \\r\\n\\r\\n \\r\\n\\r\\n",
           "effective_start": null,
           "effective_end": null,
-          "updated_at": "2026-12-03T11:00:00.649Z",
+          "updated_at": "2026-12-03T21:00:00.284Z",
           "route_relevance": {
             "classification": "confirmed_route_impact",
             "method": "text_location_match",
@@ -1060,7 +1148,7 @@
             "source_name": "City of Sammamish George Davis Creek Fish Passage and Storm Improvement Project page",
             "agency": "City of Sammamish",
             "url": "https://www.sammamish.us/projects/george-davis-creek-fish-passage-and-storm-improvement-project/",
-            "retrieved_at": "2026-12-03T11:00:00.649Z",
+            "retrieved_at": "2026-12-03T21:00:00.284Z",
             "published_or_observed_at": null
           },
           "ownership": {
@@ -1074,7 +1162,7 @@
           "provenance": {
             "source_name": "City of Sammamish George Davis Creek Fish Passage and Storm Improvement Project page",
             "source_url": "https://www.sammamish.us/projects/george-davis-creek-fish-passage-and-storm-improvement-project/",
-            "retrieved_at": "2026-12-03T11:00:00.649Z",
+            "retrieved_at": "2026-12-03T21:00:00.284Z",
             "source_notes": "HTML lane-06 source parsed from body text.",
             "corroborating_source_ids": [
               "06_TRAIL_INFRASTRUCTURE_STATUS:SAM-01"
@@ -1092,7 +1180,7 @@
           "summary": "{\"data\":\"\\r\\n \\r\\n \\r\\n \\r\\n City of Sammamish \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\r\\n\\r\\n \\r\\n\\r\\n \\r\\n\\r\\n \\r\\n\\r\\n \\r\\n\\r\\n \\r\\n\\r\\n \\r\\n\\r\\n \\r\\n\\r\\n \\r\\n \\r\\n\\r\\n \\r\\n \\r\\n\\r\\n \\r\\n\\r\\n",
           "effective_start": null,
           "effective_end": null,
-          "updated_at": "2026-12-03T11:00:00.649Z",
+          "updated_at": "2026-12-03T21:00:00.284Z",
           "route_relevance": {
             "classification": "confirmed_route_impact",
             "method": "text_location_match",
@@ -1122,7 +1210,7 @@
             "source_name": "City of Sammamish George Davis Creek project-start update page",
             "agency": "City of Sammamish",
             "url": "https://www.sammamish.us/news/george-davis-creek-project-to-start-this-spring/",
-            "retrieved_at": "2026-12-03T11:00:00.649Z",
+            "retrieved_at": "2026-12-03T21:00:00.284Z",
             "published_or_observed_at": null
           },
           "ownership": {
@@ -1136,7 +1224,7 @@
           "provenance": {
             "source_name": "City of Sammamish George Davis Creek project-start update page",
             "source_url": "https://www.sammamish.us/news/george-davis-creek-project-to-start-this-spring/",
-            "retrieved_at": "2026-12-03T11:00:00.649Z",
+            "retrieved_at": "2026-12-03T21:00:00.284Z",
             "source_notes": "HTML lane-06 source parsed from body text.",
             "corroborating_source_ids": [
               "06_TRAIL_INFRASTRUCTURE_STATUS:SAM-02"
@@ -1150,20 +1238,20 @@
       "available": true,
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "expected_cycle": "03:00",
-      "expected_start_utc": "2026-12-03T11:00:00.000Z",
-      "latest_run_id": "07_GOVERNMENT_SAFETY_ALERTS-20261203T110000Z-001",
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.583Z",
+      "expected_cycle": "13:00",
+      "expected_start_utc": "2026-12-03T21:00:00.000Z",
+      "latest_run_id": "07_GOVERNMENT_SAFETY_ALERTS-20261203T210000Z-001",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.245Z",
       "display_severity": "normal",
       "data_status": "ok",
       "freshness": {
         "overall_state": "fresh",
-        "computed_at": "2026-12-03T11:00:07.638Z",
+        "computed_at": "2026-12-03T21:00:08.983Z",
         "oldest_relevant_source_age_minutes": 0,
         "stale_source_ids": []
       },
-      "published_at": "2026-12-03T11:00:07.638Z",
-      "generated_at": "2026-12-03T11:00:00.583Z",
+      "published_at": "2026-12-03T21:00:08.983Z",
+      "generated_at": "2026-12-03T21:00:00.245Z",
       "connector_health": {
         "schema_version": "1.0.0",
         "connector_id": "07_GOVERNMENT_SAFETY_ALERTS",
@@ -1279,7 +1367,7 @@
           },
           "provenance": {
             "source_url": "https://doh.wa.gov/public-health-provider-resources/washington-health-alert-network",
-            "retrieved_at": "2026-12-03T11:00:00.583Z",
+            "retrieved_at": "2026-12-03T21:00:00.245Z",
             "source_record_hash": "hash_c31a0f8a",
             "normalization_version": "v0002"
           }
@@ -1322,7 +1410,7 @@
           },
           "provenance": {
             "source_url": "https://doh.wa.gov/public-health-provider-resources/washington-health-alert-network",
-            "retrieved_at": "2026-12-03T11:00:00.583Z",
+            "retrieved_at": "2026-12-03T21:00:00.245Z",
             "source_record_hash": "hash_29734473",
             "normalization_version": "v0002"
           }
@@ -1365,7 +1453,7 @@
           },
           "provenance": {
             "source_url": "https://doh.wa.gov/public-health-provider-resources/washington-health-alert-network",
-            "retrieved_at": "2026-12-03T11:00:00.583Z",
+            "retrieved_at": "2026-12-03T21:00:00.245Z",
             "source_record_hash": "hash_bf9b0b4d",
             "normalization_version": "v0002"
           }
@@ -1377,20 +1465,20 @@
       "available": true,
       "current_cycle_state": "RAN_CURRENT_CYCLE",
       "ran_current_cycle": true,
-      "expected_cycle": "03:00",
-      "expected_start_utc": "2026-12-03T11:00:00.000Z",
-      "latest_run_id": "08_ROUTE_FACILITIES-20261203T110000Z-001",
-      "latest_execution_or_report_at": "2026-12-03T11:00:00.462Z",
+      "expected_cycle": "13:00",
+      "expected_start_utc": "2026-12-03T21:00:00.000Z",
+      "latest_run_id": "08_ROUTE_FACILITIES-20261203T210000Z-001",
+      "latest_execution_or_report_at": "2026-12-03T21:00:00.212Z",
       "display_severity": "normal",
       "data_status": "ok",
       "freshness": {
         "overall_state": "fresh",
-        "computed_at": "2026-12-03T11:00:03.082Z",
+        "computed_at": "2026-12-03T21:00:02.333Z",
         "oldest_relevant_source_age_minutes": 0,
         "stale_source_ids": []
       },
-      "published_at": "2026-12-03T11:00:03.082Z",
-      "generated_at": "2026-12-03T11:00:00.462Z",
+      "published_at": "2026-12-03T21:00:02.333Z",
+      "generated_at": "2026-12-03T21:00:00.212Z",
       "connector_health": {
         "schema_version": "1.0.0",
         "connector_id": "08_ROUTE_FACILITIES",
